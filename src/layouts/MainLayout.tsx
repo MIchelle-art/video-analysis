@@ -23,7 +23,6 @@ const MainLayout: React.FC = () => {
                   视频库
                 </Link>
                 <Link to="/reports" className="flex items-center text-gray-600 hover:text-semir px-3 py-2 rounded-md text-sm font-medium transition-colors">
-                  <FileText className="w-4 h-4 mr-1" />
                   分析报告
                 </Link>
               </nav>
